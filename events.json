@@ -1,0 +1,18 @@
+{
+  "endpoint": [
+    {"device": " Demo-A ", "issue": "DEMO-01"},
+    {"device": "demo-b", "issue": "DEMO-02"},
+    {"device": "demo-c", "issue": "DEMO-03"}
+  ],
+  "inventory": [
+    {"asset": "demo-a", "finding": "DEMO-01"},
+    {"asset": "demo-d", "finding": "DEMO-04"},
+    {"asset": "demo-e", "finding": "DEMO-05"}
+  ],
+  "signals": {
+    "DEMO-01": {"cvss": 6.5, "epss": 0.03, "kev": true},
+    "DEMO-02": {"cvss": 9.4, "epss": 0.75, "kev": false},
+    "DEMO-03": {"cvss": 4.0, "epss": 0.02, "kev": false},
+    "DEMO-04": {"cvss": 7.7, "kev": false}
+  }
+}
